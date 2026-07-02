@@ -24,8 +24,8 @@
     "lint-staged": "lint-staged"
   },
   "dependencies": {
-    "vue": "3.5.33",
-    "vue-router": "5.0.6"
+    "vue": "3.5.39",
+    "vue-router": "5.1.0"
   },
   "devDependencies": {
     "@pact-foundation/pact": "16.3.0",
@@ -33,11 +33,11 @@
     "@tsconfig/node24": "24.0.4",
     "@types/jsdom": "28.0.1",
     "@types/node": "25.6.0",
-    "@vitejs/plugin-vue": "6.0.6",
+    "@vitejs/plugin-vue": "6.0.7",
     "@vitest/coverage-v8": "4.1.4",
     "@vitest/eslint-plugin": "1.6.16",
-    "@vue/eslint-config-typescript": "14.7.0",
-    "@vue/test-utils": "2.4.9",
+    "@vue/eslint-config-typescript": "14.9.0",
+    "@vue/test-utils": "2.4.11",
     "@vue/tsconfig": "0.9.1",
     "eslint": "10.2.0",
     "eslint-config-prettier": "10.1.8",
@@ -54,9 +54,9 @@
     "prettier": "3.8.3",
     "typescript": "6.0.2",
     "vite": "8.0.8",
-    "vite-plugin-vue-devtools": "8.1.1",
+    "vite-plugin-vue-devtools": "8.1.5",
     "vitest": "4.1.4",
-    "vue-tsc": "3.2.7"
+    "vue-tsc": "3.3.6"
   },
   "engines": {
     "node": "24.14.0",
